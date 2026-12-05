@@ -1,0 +1,11 @@
+# Environment variables (contains API keys)
+.env
+
+# Large dataset (~2.4 GB, cloned separately)
+PlantVillage-Dataset/
+
+# Python / Jupyter / Editor caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.vscode/
